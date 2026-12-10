@@ -1,7 +1,7 @@
 # Process Lasso
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Process-Lasso-2026)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Process-Lasso-2026)
+> #### Archive Раsswоrd: `2026`
 
 
 Process Lasso is a creative graphic design and photo editing suite delivering precision vector tools, non-destructive layer editing, and RAW image processing.
